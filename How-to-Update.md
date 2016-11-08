@@ -1,4 +1,5 @@
-``<nav id="enter-id-here" style="display:none" class="step-links">
+```
+<nav id="enter-id-here" style="display:none" class="step-links">
   <h3>Main Heading</h3>
   <h4>Secondary Heading</h4>
   <p>Main text</p>
@@ -15,4 +16,5 @@
     <button type="button" data-opens="problem-solved" style="cursor:pointer;">Yes</button>
     <button type="button" data-opens="service-desk" style="cursor:pointer;">No</button>
   </div>
-</nav>``
+</nav>
+```
