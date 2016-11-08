@@ -1,3 +1,5 @@
+The WebEx Troubleshooting page, runs through the common/recurrent issues that clients experience, how they can troubleshoot them and then service desk details if they still need to call.
+Each step follows the standard layout below:
 ```
 <nav id="enter-id-here" style="display:none" class="step-links">
   <h3>Main Heading</h3>
@@ -18,3 +20,7 @@
   </div>
 </nav>
 ```
+
+Section|Notes|Example
+------|-----|-----
+enter-id-here|This id is what identifies the particular step|``id="enter-id-here"``
