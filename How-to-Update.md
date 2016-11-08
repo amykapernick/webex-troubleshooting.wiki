@@ -21,6 +21,10 @@ Each step follows the standard layout below:
 </nav>
 ```
 
-Section|Notes|Example
-------|-----|-----
-enter-id-here|This id is what identifies the particular step|``id="enter-id-here"``
+<table>
+<tr>
+<td>Section</td>
+<td>Notes</td>
+<td>Example</td>
+</tr>
+</table>
