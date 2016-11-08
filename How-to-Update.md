@@ -30,7 +30,7 @@ Each step follows the standard layout below:
 <tr>
 <td>enter-id-here</td>
 <td></td>
-<td>``id="enter-id-here"``</td>
+<td>```id="enter-id-here"```</td>
 </tr>
 <tr>
 <td>Main Heading</td>
