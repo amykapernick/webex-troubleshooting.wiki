@@ -27,4 +27,39 @@ Each step follows the standard layout below:
 <td>Notes</td>
 <td>Example</td>
 </tr>
+<tr>
+<td>enter-id-here</td>
+<td></td>
+<td>``id="enter-id-here"``</td>
+</tr>
+<tr>
+<td>Main Heading</td>
+<td></td>
+<td>``<h3>Main Heading</h3>``</td>
+</tr>
+<tr>
+<td>Secondary Heading</td>
+<td></td>
+<td>``<h4>Secondary Heading</h4>``</td>
+</tr>
+<tr>
+<td>Main Text</td>
+<td></td>
+<td>``<p>Main Text</p>``</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
 </table>
